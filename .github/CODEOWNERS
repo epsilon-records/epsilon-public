@@ -1,0 +1,4 @@
+# Folder owners. The last matching line wins.
+# Each imported project adds its own line: /projects/<name>/ @owner
+* @natehouk
+/.github/ @natehouk
