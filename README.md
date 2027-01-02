@@ -1,5 +1,5 @@
-# Epsilon
+# epsilonOS
 
-Epsilon's open-source monorepo for public software and reusable shared components.
+epsilonOS is Epsilon's experimental agentic operating system and infrastructure.
 
-[Epsilon](https://madebyepsilon.com/) · [Epsilon Labs](https://github.com/epsilonlabs-co)
+[Documentation](https://meetepsilon.com/) · [Epsilon](https://madebyepsilon.com/) · [Epsilon Labs](https://github.com/epsilonlabs-co)
